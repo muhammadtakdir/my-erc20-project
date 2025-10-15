@@ -1,0 +1,6 @@
+.env
+foundry.toml.lock
+cache/
+out/
+broadcast/
+lib/
